@@ -1,0 +1,85 @@
+{
+  "name": "Dr. Sarita Kalla",
+  "role": "Assistant Professor (Grade-I)",
+  "department": "Department of Chemical Engineering",
+  "institute": "Sardar Vallabhbhai National Institute of Technology",
+  "short": "SVNIT Surat",
+  "email": "sarita_kalla@ched.svnit.ac.in",
+  "phone": "0261-2201660",
+  "scholar": "https://scholar.google.com/citations?user=mycDEjcAAAAJ",
+  "directory": "https://www.svnit.ac.in/web/department/chemical/faculty.php",
+  "intro": "Explore the research, student projects, and collaborations that shape Dr. Kalla’s work in chemical engineering at SVNIT Surat.",
+  "bio": "Dr. Sarita Kalla studies how materials and separation processes can be designed for applications in water treatment and resource recovery. At SVNIT Surat, her work brings together experimental research, modeling, doctoral and postgraduate supervision, and professional service.",
+  "appointments": [
+    [
+      "Sep 2023 – present",
+      "Assistant Professor (Grade-I)",
+      "SVNIT Surat · Department of Chemical Engineering"
+    ],
+    [
+      "Oct 2019 – Sep 2023",
+      "Assistant Professor (Grade-II)",
+      "SVNIT Surat · Department of Chemical Engineering"
+    ],
+    [
+      "Jan 2018 – Oct 2019",
+      "Lecturer and in-charge Head",
+      "Government Polytechnic College, Barmer · Department of Chemical Engineering"
+    ]
+  ],
+  "education": [
+    {
+      "year": "2019",
+      "degree": "Ph.D. in Chemical Engineering",
+      "institution": "Malaviya National Institute of Technology, Jaipur",
+      "logo": "uni-mnit.webp"
+    },
+    {
+      "year": "2015",
+      "degree": "M.Tech. in Process Modeling and Simulation",
+      "institution": "Aligarh Muslim University · Honours",
+      "logo": "uni-amu.webp"
+    },
+    {
+      "year": "2008",
+      "degree": "B.E. in Chemical Engineering",
+      "institution": "University of Rajasthan · Honours",
+      "logo": "uni-raj.webp"
+    },
+    {
+      "year": "2004",
+      "degree": "Diploma in Pharmacy",
+      "institution": "University of Rajasthan",
+      "logo": "uni-raj.webp"
+    }
+  ],
+  "recognition": [
+    [
+      "2019",
+      "Prof. Shyamal Kanti Sanyal Memorial Award",
+      "Indian Institute of Chemical Engineers · Best Ph.D. thesis in membranes research with significant commercial potential."
+    ],
+    [
+      "2025",
+      "Single-year scientific impact",
+      "Listed in the Stanford–Elsevier top 2% scientists dataset in chemical engineering for single-year impact, as recorded in her CV."
+    ],
+    [
+      "2022",
+      "The Chemical Weekly Prize · Second Prize",
+      "Awarded to undergraduate co-author Pragya Narayana Prasad for their paper on plant-microbial fuel cells."
+    ]
+  ],
+  "editorial": [
+    "Guest editor for a special issue on reticular microporous and mesoporous materials in Microporous and Mesoporous Materials.",
+    "Early Career Editorial Council Board member, Microporous and Mesoporous Materials."
+  ],
+  "memberships": [
+    "Society for Materials Chemistry, India",
+    "American Chemical Society (2024)",
+    "Indian Society for Technical Education",
+    "Institution of Engineers (India)",
+    "Indian Institute of Chemical Engineers",
+    "Indian Desalination Association"
+  ]
+}

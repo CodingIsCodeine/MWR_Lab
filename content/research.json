@@ -1,0 +1,97 @@
+{
+  "areas": [
+    [
+      "Separation science",
+      "Membrane design and fabrication, membrane distillation, and adsorption."
+    ],
+    [
+      "Process modeling and optimization",
+      "Mathematical simulation, experimental design, and data-driven prediction of process performance."
+    ],
+    [
+      "Materials and environmental applications",
+      "Functional materials for desalination, wastewater treatment, catalysis, and pollutant recovery."
+    ]
+  ],
+  "projects": [
+    [
+      "seawater",
+      "2020–2022 · Institute R&D grant",
+      "Seawater desalination",
+      "₹9.75 lakh to study air-gap membrane distillation using a synthesized hydrophobic membrane and investigate the feasibility of zero liquid discharge."
+    ],
+    [
+      "solarpure",
+      "Innovation · i-Hub Gujarat",
+      "SolarPure",
+      "Co-founded to develop sustainable wastewater purification solutions. Supported by a ₹7 lakh Startup Srujan Seed Support (S4) grant."
+    ]
+  ],
+  "patents": [
+    [
+      "549292",
+      "202321041180",
+      "30 Aug 2024",
+      "A metal-organic framework incorporated hollow fiber membrane for rubber processing wastewater treatment"
+    ],
+    [
+      "551432",
+      "202321045898",
+      "30 Sep 2024",
+      "DES encapsulated MIL–101(Cr)/PVDF mixed matrix membrane for dye degradation from industrial wastewater"
+    ],
+    [
+      "554308",
+      "202321038682",
+      "13 Nov 2024",
+      "Indium(III)-based MOF and synthetic strategies thereof and adsorptive removal of dyes"
+    ],
+    [
+      "555545",
+      "202321040214",
+      "29 Nov 2024",
+      "A microwave-based method for synthesis of indium(III)-based MOF"
+    ],
+    [
+      "578206",
+      "202521003202",
+      "14 Jan 2026",
+      "An electron-rich triazine-based covalent organic framework method of synthesis and use thereof"
+    ],
+    [
+      "605211",
+      "202521089073",
+      "07 Oct 2026",
+      "A TAMbh-Cu(II) complex as heterogeneous catalysts and process of preparation thereof"
+    ],
+    [
+      "605308",
+      "202521098136",
+      "08 Oct 2026",
+      "Highly selective metal covalent organic framework membrane for the recovery from pharmaceutical"
+    ]
+  ],
+  "designs": [
+    "Amol V. Sonawane, Dr. Sarita Kalla, Dr. C. M. Patel, Dr. Z. V. P. Murthy (2021), “MBR-Flat Sheet Module”, No. 341280-001, Granted in March 2022.",
+    "Amol V. Sonawane, Dr. Sarita Kalla, Dr. Z. V. P. Murthy (2022), “Direct contact membrane distillation module for desalination” No. 360754-001, Granted in April 2022.",
+    "Nishi Mehta, Dr. Pallvita Yadav, Dr. Sarita Kalla (2022), “Sanitary Patch” No. 362650-001, granted in June 2022."
+  ],
+  "applications": [
+    [
+      "202521078874",
+      "20 Aug 2025",
+      "Development of porous MOFs and beads for efficient multiphase iodine capture"
+    ],
+    [
+      "202521128660",
+      "18 Dec 2025",
+      "Tetrazine-based covalent organic polymers as supercapacitor electrode material"
+    ]
+  ],
+  "project_images": {
+    "solarpure": {
+      "file": "",
+      "alt": "SolarPure project photograph"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Membrane and Water Remediation Lab",
+  "short": "MWR Lab",
+  "intro": "We study how membranes and functional materials can remove pollutants, recover resources and make water suitable for reuse.",
+  "mission": "Add the approved laboratory mission here.",
+  "logo": "",
+  "portrait": "",
+  "groupPhoto": "",
+  "members": [],
+  "facilities": [],
+  "news": [],
+  "opportunities": [],
+  "themes": [
+    {
+      "id": "membranes",
+      "title": "Membrane engineering",
+      "image": "fibres.webp",
+      "question": "How can a membrane pass water vapour while keeping liquid water out?",
+      "description": "In membrane distillation, water evaporates on the warm side of a porous film. Vapour crosses the dry pores and condenses on the cooler side. Dissolved salts stay behind. Pore size, surface chemistry and fabrication conditions influence when liquid starts to enter those pores.",
+      "application": "Seawater desalination and treatment of textile effluent",
+      "project": "seawater",
+      "papers": ["work-ca4e1be335","work-8192ecb44f"]
+    },
+    {
+      "id": "materials",
+      "title": "Functional materials",
+      "image": "framework.webp",
+      "question": "What makes a porous material selective for a particular pollutant?",
+      "description": "Metal–organic frameworks (MOFs) and covalent organic frameworks (COFs) have networks of small pores. The chemical groups inside those pores can attract particular molecules. Research on adsorption examines what binds, how much a material can hold and whether it can be reused. Catalysis offers a second route by transforming contaminants.",
+      "application": "Dye adsorption, iodine capture and catalytic treatment",
+      "project": "patent-554308",
+      "papers": ["work-bd3fd0cafb","work-9945065b14"]
+    },
+    {
+      "id": "water",
+      "title": "Water remediation",
+      "image": "water.webp",
+      "question": "How does a treatment process respond when the feed water changes?",
+      "description": "Municipal sewage and industrial effluents contain different mixtures of pollutants. Experiments measure how much water crosses a membrane and which substances remain behind. Mathematical models and experimental design help compare operating conditions and identify trade-offs between water recovery and separation quality.",
+      "application": "Municipal sewage, industrial wastewater and process optimisation",
+      "project": "solarpure",
+      "papers": ["work-1e401f4df9","work-c8be7cf939"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mwr-lab-svnit",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack && node scripts/export.mjs",
+    "start": "serve dist -l 3000"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "serve": "^14.2.4"
+  },
+  "engines": {"node": ">=20.9"}
+}
