@@ -1,0 +1,631 @@
+/* =====================================
+   DESIGN SYSTEM
+===================================== */
+
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  --ink: #082d40;
+  --sea: #006966;
+  --mist: #eff6f5;
+}
+
+
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+h1,
+h2,
+.study h3,
+.brand {
+  font-family: var(--serif);
+  letter-spacing: -.035em;
+}
+
+h3 {
+  letter-spacing: -.018em;
+}
+
+.brand {
+  font-size: 1.48rem;
+}
+
+.brand small {
+  font-family: DM, sans-serif;
+}
+
+a {
+  transition:
+    color .2s,
+    text-decoration-color .2s;
+}
+
+.row h3 a {
+  text-decoration-color: #9ebcbb;
+}
+
+.row h3 a:hover {
+  color: var(--sea);
+  text-decoration-color: currentColor;
+}
+
+
+/* =====================================
+   NAVIGATION AND PAGE DESIGN
+===================================== */
+
+@media screen {
+
+  header {
+    position: sticky;
+    top: 0;
+    background: #fffffffa;
+
+    box-shadow:
+      0 3px 18px #082d4009;
+  }
+
+  html {
+    scroll-padding-top: 6rem;
+  }
+
+  nav.open {
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+  }
+
+
+  /* Interior page banners */
+
+  .mast {
+    background:
+      linear-gradient(
+        105deg,
+        #eff6f5 45%,
+        transparent 100%
+      ),
+
+      repeating-radial-gradient(
+        ellipse 29% 97% at 96% 150%,
+        transparent 0 14px,
+        #007b801f 15px,
+        transparent 16px
+      ),
+
+      #dcedeb;
+  }
+
+  .mast .label,
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+  }
+
+  .mast .label::before,
+  .eyebrow::before {
+    content: "";
+    width: 2rem;
+    height: 2px;
+    background: currentColor;
+  }
+
+
+  /* Hero typography */
+
+  .hero h1 {
+    font-size: clamp(2rem, 4.95vw, 5.25rem);
+    letter-spacing: -.038em;
+    line-height: 1.05;
+  }
+
+  .hero h1 span {
+    display: block;
+    color: #a2ede2;
+  }
+
+  .hero p {
+    max-width: min(45%, 44ch);
+  }
+
+
+  /* Interactive buttons */
+
+  .cta span,
+  .read span {
+    display: inline-block;
+    margin-left: .6rem;
+  }
+
+  .cta:hover span {
+    transform: translateY(3px);
+  }
+
+
+  /* Image explanation dialog */
+
+  dialog {
+    border-radius: 8px;
+    max-height: 88dvh;
+  }
+
+  dialog::backdrop {
+    backdrop-filter: blur(6px);
+  }
+
+
+  /* Research highlight */
+
+  .highlight {
+    background: var(--ink);
+    color: #d8e9ea;
+  }
+
+  .highlight h2,
+  .highlight a {
+    color: white;
+  }
+
+  .highlight .label {
+    color: var(--aqua);
+  }
+
+  .highlight a {
+    text-decoration-color: var(--aqua);
+  }
+
+
+  /* Publication and academic records */
+
+  .row,
+  .paper {
+    transition: background-color .25s;
+  }
+
+  .row:hover,
+  .paper:hover {
+    background-color: #f2f8f7;
+  }
+
+
+  /* Expandable sections */
+
+  summary {
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::before {
+    content: "+";
+    display: inline-block;
+    margin-right: .8rem;
+    font-size: 1.25rem;
+    line-height: 1;
+  }
+
+  details[open] > summary::before {
+    transform: rotate(45deg);
+  }
+
+}
+
+
+/* =====================================
+   INTERACTIVE RESEARCH EXPLORER
+===================================== */
+
+.explorer {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 6%;
+  align-items: center;
+}
+
+.choices {
+  margin: 1.6rem 0 1.15rem;
+  border-top: 1px solid var(--line);
+}
+
+.choices button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+
+  gap: 1rem;
+  width: 100%;
+
+  text-align: left;
+
+  font:
+    400
+    clamp(1.15rem, 1.7vw, 1.55rem)/1.25
+    var(--serif);
+
+  color: var(--ink);
+
+  padding: 1.15rem .7rem;
+  background: transparent;
+
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+
+  transform: none;
+}
+
+.choices small {
+  font: 700 .76rem DM, sans-serif;
+  color: var(--sea);
+}
+
+.choices button:hover {
+  background: #f5f9f9;
+}
+
+
+/* Active theme */
+
+.choices [aria-pressed="true"] {
+  background: var(--mist);
+
+  box-shadow:
+    inset 3px 0 var(--sea);
+
+  color: var(--sea);
+}
+
+.choices button span {
+  opacity: .45;
+  transform: translateX(-5px);
+}
+
+.choices button:is(
+  :hover,
+  [aria-pressed="true"]
+) span {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.explorer > div > a:not(.study) {
+  display: inline-block;
+  margin: .5rem 1.4rem 0 0;
+
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+
+/* =====================================
+   RESEARCH IMAGE PREVIEW
+===================================== */
+
+#preview {
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.study {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: flex-end;
+
+  min-height: clamp(23rem, 30vw, 28rem);
+  padding: clamp(1.4rem, 3vw, 3rem);
+
+  color: white;
+  text-decoration: none;
+}
+
+.study:focus-visible {
+  outline-offset: -5px;
+  outline-color: white;
+}
+
+.study img,
+.study::before {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  z-index: -2;
+}
+
+.study::before {
+  content: "";
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      transparent,
+      #021c2ad9 57%,
+      #021c2a 100%
+    );
+}
+
+.study .label {
+  color: var(--aqua);
+}
+
+.study h3 {
+  color: white;
+
+  max-width: 32ch;
+
+  font-size:
+    clamp(1.5rem, 2.3vw, 2.25rem);
+
+  line-height: 1.15;
+  margin: .7rem 0 1.3rem;
+}
+
+.read {
+  font-weight: 700;
+  font-size: .95rem;
+}
+
+.study:is(:hover, :focus-visible) .read span {
+  transform: translateX(5px);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 860px) {
+
+  .explorer {
+    grid-template-columns: 1fr;
+    gap: 1.65rem;
+  }
+
+  .choices {
+    margin: 1rem 0 .65rem;
+  }
+
+  .choices button {
+    padding-block: .9rem;
+  }
+
+  .study {
+    min-height: 20rem;
+  }
+
+}
+
+
+@media (max-width: 739px) {
+
+  .hero h1 {
+    font-size: 8.8vw;
+  }
+
+  .hero p {
+    max-width: 42ch;
+  }
+
+  .hero .eyebrow {
+    display: grid;
+    gap: .35rem;
+  }
+
+  .hero .eyebrow::before {
+    display: none;
+  }
+
+}
+
+
+@media (min-width: 1080px) {
+
+  nav.open {
+    overflow: visible;
+  }
+
+}
+
+
+/* =====================================
+   ANIMATION KEYFRAMES
+===================================== */
+
+@keyframes arrive {
+
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+
+@keyframes settle {
+
+  from {
+    transform: scale(1.045);
+  }
+
+}
+
+
+@keyframes progress {
+
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+
+}
+
+
+/* =====================================
+   ANIMATIONS AND MICROINTERACTIONS
+===================================== */
+
+@media screen and
+(prefers-reduced-motion: no-preference) {
+
+
+  /* Smooth transitions between pages */
+
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-group(root) {
+    animation-duration: .24s;
+  }
+
+
+  /* Staggered hero entrance */
+
+  .hero-copy {
+    animation: none;
+  }
+
+  .hero-copy > *,
+  .study > div,
+  nav.open,
+  details[open] > a {
+    animation:
+      arrive .52s var(--ease) both;
+  }
+
+  .hero-copy h1 {
+    animation-delay: .06s;
+  }
+
+  .hero-copy p {
+    animation-delay: .13s;
+  }
+
+  .hero-copy .cta {
+    animation-delay: .2s;
+    animation-fill-mode: backwards;
+  }
+
+
+  /* Scientific illustration entrance */
+
+  .hero .cover {
+    animation:
+      settle 1.9s var(--ease);
+  }
+
+
+  /* Research image transitions */
+
+  .study img {
+    animation:
+      settle .75s var(--ease);
+
+    transition:
+      transform .7s;
+  }
+
+  .study:hover img {
+    transform: scale(1.035);
+  }
+
+
+  /* Arrow and disclosure animations */
+
+  .choices span,
+  .read span,
+  .cta span,
+  summary::before {
+    transition:
+      transform .3s var(--ease),
+      opacity .3s;
+  }
+
+
+  /* Reading progress indicator */
+
+  @supports (animation-timeline: scroll()) {
+
+    header::after {
+      content: "";
+
+      position: absolute;
+      inset: auto 0 -1px;
+
+      height: 2px;
+
+      background: var(--sea);
+
+      transform-origin: left;
+
+      animation: progress linear both;
+      animation-timeline: scroll(root);
+    }
+
+  }
+
+
+  /* Scroll-triggered section reveals */
+
+  @supports (animation-timeline: view()) {
+
+    .highlight,
+    .pair,
+    .theme,
+    .person,
+    .degree,
+    .page-index .row {
+
+      animation: arrive linear both;
+
+      animation-timeline: view();
+
+      animation-range:
+        entry 0%
+        entry 28%;
+    }
+
+  }
+
+}
+
+
+/* =====================================
+   PRINT SUPPORT
+===================================== */
+
+@media print {
+
+  .choices {
+    display: none;
+  }
+
+  .study {
+    min-height: 0;
+    padding: 0;
+    color: black;
+  }
+
+  .study img,
+  .study::before {
+    display: none;
+  }
+
+  .study .label,
+  .study h3 {
+    color: black;
+  }
+
+}
