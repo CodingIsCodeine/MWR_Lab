@@ -167,11 +167,11 @@ function ResearchThemes() {
 
         </div>
 
-        <a href="research.html">
+        <a href="/research">
           All research
         </a>
 
-        <a href="projects.html">
+        <a href="/projects">
           Projects &amp; innovation
         </a>
 
@@ -189,7 +189,7 @@ function ResearchThemes() {
         <a
           className="study"
           key={theme.id}
-          href={'research.html#' + theme.id}
+          href={'/research#' + theme.id}
         >
 
           <img
@@ -233,7 +233,7 @@ function FeaturedPaper({ id }) {
   if (!paper) return null;
 
   const title = (
-    <a href={'publications.html#' + id}>
+    <a href={'/publications#' + id}>
       {paper.title}
     </a>
   );
@@ -291,7 +291,7 @@ export default function Home() {
               and the feasibility of zero liquid discharge.
             </p>
 
-            <a href="projects.html#seawater">
+            <a href="/projects#seawater">
               Project details
             </a>
 
@@ -310,7 +310,7 @@ export default function Home() {
               Selected publications
             </h2>
 
-            <a href="publications.html">
+            <a href="/publications">
               Full bibliography
             </a>
 
@@ -338,7 +338,7 @@ export default function Home() {
               Lead faculty · {faculty.department}
             </p>
 
-            <a href="people.html">
+            <a href="/people">
               Research team
             </a>
 
@@ -356,7 +356,7 @@ export default function Home() {
 
             <Updates />
 
-            <a href="news.html">
+            <a href="/news">
               Events and opportunities
             </a>
 

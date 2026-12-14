@@ -9,7 +9,7 @@ export default function News() {
       <div id="opportunities">
         <Panel title="Opportunities">
           <Updates items={lab.opportunities} empty="Add confirmed positions, eligibility and application dates here." />
-          <a href="contact.html">Student and collaboration enquiries</a>
+          <a href="/contact">Student and collaboration enquiries</a>
         </Panel>
       </div>
       <h2>Faculty activity archive</h2>

@@ -23,7 +23,7 @@ export default function Facilities() {
           </div>
         </article>
       ))}
-      <a href="contact.html">Facilities enquiries</a>
+      <a href="/contact">Facilities enquiries</a>
     </Page>
   );
 }

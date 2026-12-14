@@ -19,7 +19,7 @@ export default function People() {
       </Panel>
       <Panel title="Academic supervision">
         <p>The faculty supervision archive lists doctoral and master’s research recorded in Dr. Kalla’s CV. Current laboratory affiliation requires separate confirmation.</p>
-        <a href="mentoring.html">Supervision archive</a>
+        <a href="/mentoring">Supervision archive</a>
       </Panel>
     </Page>
   );

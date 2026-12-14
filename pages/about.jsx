@@ -10,7 +10,7 @@ export default function About() {
       <Panel title="Research approach">
         <p>What controls the passage of water through a membrane? How can a material capture one pollutant in a complex mixture? These questions connect the design of porous materials to the treatment of seawater and wastewater.</p>
         <p>Experiments reveal how a separation changes with the feed and operating conditions. Process models help interpret these measurements and compare possible designs.</p>
-        <a href="research.html">Research themes</a>
+        <a href="/research">Research themes</a>
       </Panel>
       <Panel title="Mission"><p className="pending">{lab.mission}</p></Panel>
       <LeadFaculty />

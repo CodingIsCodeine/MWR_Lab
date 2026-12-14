@@ -15,7 +15,7 @@ const parents = { profile: 'people', cv: 'people', mentoring: 'people', projects
 
 function Brand() {
   return (
-    <a className="brand" href="index.html">
+    <a className="brand" href="/">
       {lab.logo ? <img src={lab.logo} alt="" width="46" /> : (
         <svg viewBox="0 0 48 46" aria-hidden="true" width="44" height="44" fill="none">
           <path d="M2 15 23 4l22 11-22 11Z" fill="#008787" />
@@ -50,7 +50,7 @@ function Header({ page }) {
         aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
       <nav id="mainnav" aria-label="Main" className={open ? 'open' : ''}>
         {Object.entries(navigation).map(([slug, title]) => (
-          <a key={slug} href={slug + '.html'} aria-current={page === slug ? 'page' : undefined}
+          <a key={slug} href={slug === 'index' ? '/' : '/' + slug} aria-current={page === slug ? 'page' : undefined}
             className={(parents[page] || page) === slug ? 'active' : ''}>{title}</a>
         ))}
       </nav>
@@ -65,12 +65,12 @@ function Footer() {
         <p>{faculty.department}<br />{faculty.institute}<br />Surat, Gujarat 395007, India</p>
       </div>
       <div>
-        <a href="projects.html">Projects &amp; innovation</a>
-        <a href="news.html#opportunities">Opportunities</a>
-        <a href="about.html#gallery">Gallery</a>
+        <a href="/projects">Projects &amp; innovation</a>
+        <a href="/news#opportunities">Opportunities</a>
+        <a href="/about#gallery">Gallery</a>
       </div>
       <div>
-        <a href="people.html">Research team</a>
+        <a href="/people">Research team</a>
         <a href={faculty.directory}>SVNIT faculty directory</a>
         <a href={'mailto:' + faculty.email}>{faculty.email}</a>
       </div>

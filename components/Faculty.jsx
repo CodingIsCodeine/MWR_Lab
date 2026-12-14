@@ -14,7 +14,7 @@ export function LeadFaculty() {
         <h2>{faculty.name}</h2><p>{faculty.role} · {faculty.department}</p>
         <p>{faculty.bio}</p>
         <div className="links">
-          <a href="profile.html">Academic profile</a>
+          <a href="/profile">Academic profile</a>
           <a href={faculty.scholar}>Google Scholar</a>
           <a href={'mailto:' + faculty.email}>Email</a>
         </div>

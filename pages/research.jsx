@@ -6,9 +6,9 @@ export default function Research() {
   return (
     <Page title="Research" lead="From molecular interactions in a pore to the performance of a water treatment process.">
       <div className="links">
-        <a href="projects.html">Projects &amp; innovation</a>
-        <a href="facilities.html">Facilities</a>
-        <a href="publications.html">Publications</a>
+        <a href="/projects">Projects &amp; innovation</a>
+        <a href="/facilities">Facilities</a>
+        <a href="/publications">Publications</a>
       </div>
       {lab.themes.map(theme => (
         <section key={theme.id} className="theme" id={theme.id}>
@@ -17,11 +17,11 @@ export default function Research() {
             <span className="label">{theme.title}</span>
             <h2>{theme.question}</h2><p>{theme.description}</p>
             <p><strong>Applications</strong> · {theme.application}</p>
-            <a href={'projects.html#' + theme.project}>Related project or patent</a>
+            <a href={'/projects#' + theme.project}>Related project or patent</a>
             <details>
               <summary>Related publications</summary>
               {theme.papers.map(id => (
-                <a key={id} href={'publications.html#' + id}>{papers.find(p => p.id === id).title}</a>
+                <a key={id} href={'/publications#' + id}>{papers.find(p => p.id === id).title}</a>
               ))}
             </details>
           </div>
